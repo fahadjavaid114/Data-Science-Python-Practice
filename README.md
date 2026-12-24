@@ -14,7 +14,15 @@ A collection of Python notebooks from my Data Science coursework, covering explo
 | [Practice: Titanic fare statistics](notebooks/practice-titanic-fare-statistics.ipynb) | Dataset inspection and descriptive statistics on passenger fares |
 | [Practice: employee exploration and NumPy](notebooks/practice-employee-exploration-numpy.ipynb) | Early data exploration, date/gender normalization and a Python-list versus NumPy summation timing exercise |
 
-## Run locally
+## Local run setup
+
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/Data-Science-Python-Practice.git
+cd Data-Science-Python-Practice
+```
+
 
 Install Python 3 and the dependencies:
 
